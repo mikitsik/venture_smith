@@ -73,7 +73,7 @@ gem 'faker', '~> 3.8', groups: %i[development test]
 
 gem 'shoulda-matchers', '~> 7.0', group: :test
 
-gem 'rubocop', '~> 1.87', groups: %i[development test], require: false
+gem 'rubocop', '~> 1.88', groups: %i[development test], require: false
 
 gem 'rubocop-rails', '~> 2.35', groups: %i[development test], require: false
 
