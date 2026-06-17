@@ -71,7 +71,7 @@ gem 'factory_bot_rails', '~> 6.5', groups: %i[development test]
 
 gem 'faker', '~> 3.8', groups: %i[development test]
 
-gem 'shoulda-matchers', '~> 7.0', group: :test
+gem 'shoulda-matchers', '~> 8.0', group: :test
 
 gem 'rubocop', '~> 1.87', groups: %i[development test], require: false
 
